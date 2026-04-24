@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Freehold Township HS – Home</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+      body { padding-top: 70px; }
+      footer { margin-top: 40px; padding: 20px 0; background:#f8f9fa; }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">Freehold Twp HS</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="academics.html">Academics</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="athletics.html">Athletics</a>
+            </li>
+          </ul>
+          <button class="btn btn-outline-light me-2" data-bs-toggle="offcanvas" data-bs-target="#quickLinks">
+            Quick Links
+          </button>
+          <button class="btn btn-light" data-bs-toggle="modal" data-bs-target="#contactModal">
+            Contact
+          </button>
+        </div>
+      </div>
+    </nav>
+
+
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="quickLinks">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title">Quick Links</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+      </div>
+      <div class="offcanvas-body">
+        <ul class="list-group">
+          <li class="list-group-item"><a href="index.html">School Home</a></li>
+          <li class="list-group-item"><a href="academics.html">Course Catalog</a></li>
+          <li class="list-group-item"><a href="athletics.html">Sports Schedule</a></li>
+        </ul>
+      </div>
+    </div>
+
+
+   
+    <div class="modal fade" id="contactModal" tabindex="-1">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">Contact Freehold Township HS</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+          </div>
+         
+          </div>
+          <div class="modal-footer">
+            <button class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <main class="container">
+     
+      <div id="schoolCarousel" class="carousel slide mb-4" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#schoolCarousel" data-bs-slide-to="0" class="active"></button>
+          <button type="button" data-bs-target="#schoolCarousel" data-bs-slide-to="1"></button>
+          <button type="button" data-bs-target="#schoolCarousel" data-bs-slide-to="2"></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="https://th.bing.com/th/id/OIP.tED9sBWBx7u3ABIxFsjmJQHaE7?w=251&h=180&c=7&r=0&o=7&pid=1.7&rm=3" class="d-block w-100" alt="School building">
+            <div class="carousel-caption d-none d-md-block">
+              <h5>Welcome to Freehold Township High School</h5>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="data:image/webp;base64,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" class="d-block w-100" alt="Classroom">
+            <div class="carousel-caption d-none d-md-block">
+              <h5>Engaging Classrooms</h5>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="https://th.bing.com/th/id/OIP.dlUMAtqU_A5eyzfXDNmGRAHaEd?w=298&h=180&c=7&r=0&o=7&pid=1.7&rm=3" class="d-block w-100" alt="Football field">
+            <div class="carousel-caption d-none d-md-block">
+              <h5>Patriot Pride in Athletics</h5>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#schoolCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#schoolCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+
+
+     
+      <section class="mb-4">
+        <h1 class="mb-3">Freehold Township High School</h1>
+        <p>
+          A comprehensive high school focused on
+          <span class="badge bg-success">Academics</span>
+          <span class="badge bg-info text-dark">Activities</span>
+          <span class="badge bg-warning text-dark">Athletics</span>.
+        </p>
+        <p>
+          Our students have access to rigorous coursework, competitive sports, and a wide range of clubs and programs.
+        </p>
+      </section>
+
+
+     
+      <section class="mb-4">
+        <h2 class="h4">Frequently Asked Question</h2>
+        <p>
+          <button class="btn btn-outline-primary" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+            What time does school start?
+          </button>
+        </p>
+        <div class="collapse" id="faq1">
+          <div class="card card-body">
+            The school day begins at 7:30 AM and ends at 2:15 PM.
+          </div>
+        </div>
+      </section>
+
+
+      <section class="row">
+        <div class="col-md-6 mb-3">
+          <h2 class="h4">School Overview</h2>
+          <p>
+            Freehold Township High School offers a supportive learning environment with dedicated teachers,
+            modern facilities, and a strong sense of community.
+          </p>
+        </div>
+        <div class="col-md-6 mb-3">
+          <h2 class="h4">Programs & Opportunities</h2>
+          <p>
+            Students can explore Advanced Placement courses, career and technical education, and a variety of
+            extracurricular activities that prepare them for college and careers.
+          </p>
+        </div>
+      </section>
+    </main>
+
+
+    <footer class="text-center">
+      <div class="container">
+        <small>&copy; 2026 Freehold Township High School (Student Project)</small>
+      </div>
+    </footer>
+
+
+   
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
